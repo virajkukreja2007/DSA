@@ -9,3 +9,6 @@ All solved problems organized by pattern/category.
 ## Binary Search
 - [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) - *Easy*
 - [Binary Search](./LeetCode/Easy/Binary%20Search) - *Easy*
+
+## Stack
+- [Next Greater Element I](./LeetCode/Easy/Next%20Greater%20Element%20I) - *Easy*
